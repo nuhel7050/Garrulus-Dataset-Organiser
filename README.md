@@ -32,7 +32,7 @@
 
 ## Overview
 
-Traditional file system organization fails to provide the sophisticated search, filtering, and analysis capabilities required for scientific research and operational decision-making. Garrulus implements a **hierarchical, metadata-rich database architecture** that transforms raw drone data into a queryable system for managing, organizing, and searching drone imagery and ROS bag data with:
+Garrulus was built to manage **6 TB+ of unstructured drone data** collected across multi-sensor field campaigns. Traditional file system organization fails to provide the sophisticated search, filtering, and analysis capabilities required for scientific research and operational decision-making. Garrulus implements a **hierarchical, metadata-rich database architecture** that transforms raw drone data into a queryable system for managing, organizing, and searching drone imagery and ROS bag data with:
 
 - Automatic EXIF/TIFF/ROS metadata extraction
 - Multi-format file support (JPEG, TIFF, MP4, ROS bags)
